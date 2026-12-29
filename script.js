@@ -65,9 +65,11 @@ function playGame() {
   }
 
   if (humanScore > computerScore) {
-    console.log("Winner");
+    console.log(`Winner, Your Score: ${humanScore} Opponents Score: ${computerScore}`);
+  } else if (humanScore === computerScore) {
+    console.log(`Tie, Your Score: ${humanScore} Opponents Score: ${computerScore}`);
   } else {
-    console.log("Loser");
+     console.log(`Loser, Your Score: ${humanScore} Opponents Score: ${computerScore}`);
   }
 }
 
